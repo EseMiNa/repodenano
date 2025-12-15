@@ -1,0 +1,68 @@
+label{
+    color:red;
+    font-size: 2rem; 
+    font-weight: 800;
+    background-color: aqua;
+}
+form{
+    text-align: center;
+}
+p{
+    line-height: 1.9;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: dashed;
+    
+
+}
+
+/*.hijo{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    margin-left: auto;
+    margin-right: auto;
+}*/
+
+/*.padre{
+    position: relative;
+}
+.hijo{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.padre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: row;
+    width: 600px;
+    flex-wrap: wrap;
+    align-content: space-around;
+}
+.hijo{
+    width: 150px;
+    height: 150px;
+    background-color: blueviolet;
+    margin: 8px;
+    color: aliceblue;
+}
+#hijo4{
+    align-self: flex-end;
+}*/
+.padre{
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    /*grid-template-columns: 25% 20px 25%;
+    grid-template-rows: 20px 50%; */
+    grid-template: 50% 50% / 33.33% 33.33% 33.33%;
+    column-gap:  28px;
+    row-gap: 50px;
+    grid-template-areas: header header
+                         left contenido
+                         footer footer;    
+}
